@@ -1,4 +1,4 @@
-A list of live samples report of open source projects. Click on one of the badges to access the report!
+A list of live samples report of open source projects. Click on one of the badges to access the full report.
 
 | Project          | Security      | Stability  |
 |:---------------- | ------------- | ---------- |
